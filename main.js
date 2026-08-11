@@ -86,7 +86,7 @@ class Class extends Client {
                             this.reloadCommand(c.replace('.js',''));
                         } catch (error) {
                             console.log(`${red('[Commands Reload]')} Failed to reload command ${c}: ${error.stack || error}`)
-                            throw new Error(`${red('[Commands Reload]')} Failed to load event ${e}: ${error.stack || error}`)
+                            throw new Error(`${red('[Commands Reload]')} Failed to load command ${c}: ${error.stack || error}`)
                         }
                     }
                 }
